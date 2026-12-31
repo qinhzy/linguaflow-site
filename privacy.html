@@ -3,49 +3,83 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LinguaFlow · 译流 — 隐私政策 / Privacy Policy</title>
-<style>
-  body { font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Segoe UI", sans-serif; max-width: 760px; margin: 40px auto; padding: 0 20px; line-height: 1.7; color: #171a2c; background: #f3f4f9; }
-  h1 { font-size: 26px; } h2 { font-size: 20px; margin-top: 32px; } h3 { font-size: 17px; margin-top: 24px; }
-  section { background: #fff; border: 1px solid rgba(20,24,60,.08); border-radius: 16px; padding: 24px 28px; margin-bottom: 20px; }
-  code { background: #eef; padding: 1px 5px; border-radius: 4px; }
-  .muted { color: #737a94; font-size: 14px; }
-</style>
+<title data-zh="隐私政策 - LinguaFlow 译流" data-en="Privacy Policy - LinguaFlow">隐私政策 - LinguaFlow 译流</title>
+<meta name="description" data-attr="content" data-zh="LinguaFlow 译流的隐私政策：不设账户、不含统计或广告 SDK，数据保存在你自己的设备上。" data-en="LinguaFlow privacy policy: no accounts, no analytics or advertising SDKs, and your data stays on your device." content="LinguaFlow 译流的隐私政策：不设账户、不含统计或广告 SDK，数据保存在你自己的设备上。">
+<link rel="canonical" href="https://qinhzy.github.io/linguaflow-site/privacy.html">
+<meta name="theme-color" content="#f3f4f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1016" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="img/icon-96.png" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<script src="js/boot.js"></script>
+<link rel="stylesheet" href="css/site.css">
+<script src="js/site.js" defer></script>
 </head>
 <body>
+<a class="skip" href="#main"><span class="zh">跳到正文</span><span class="en">Skip to content</span></a>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="img/icon-96.png" alt="" width="34" height="34">LinguaFlow<span class="zh">译流</span></a>
+    <nav class="nav" id="nav" data-attr="aria-label" data-zh="主导航" data-en="Main">
+      <a href="./"><span class="zh">首页</span><span class="en">Home</span></a>
+      <a href="./#try"><span class="zh">试用</span><span class="en">Try it</span></a>
+      <a href="./#download"><span class="zh">下载</span><span class="en">Download</span></a>
+    </nav>
+    <div class="seg js-only" role="group" data-attr="aria-label" data-zh="语言 / Language" data-en="Language / 语言">
+      <button type="button" data-set-lang="zh" lang="zh-CN" aria-label="中文">中</button>
+      <button type="button" data-set-lang="en" lang="en" aria-label="EN, English">EN</button>
+    </div>
+    <button type="button" class="icon-btn js-only" id="theme" data-attr="aria-label" data-zh="切换深色或浅色" data-en="Toggle dark mode">
+      <svg class="icon i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+      <svg class="icon i-sun" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4"/></g></svg>
+    </button>
+    <button type="button" class="icon-btn" id="menu" aria-expanded="false" aria-controls="nav" data-attr="aria-label" data-zh="菜单" data-en="Menu">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main class="doc" id="main">
+<article class="zh" lang="zh-CN">
 <h1>LinguaFlow · 译流 隐私政策</h1>
-<p class="muted">生效日期 / Effective date: 2026-09-21 · 适用于 iOS、Android 与桌面版</p>
-
-<section>
-<h2>中文</h2>
-<h3>我们收集什么</h3>
+<p class="meta">生效日期：2026-09-21。适用于 iOS、Android 与桌面版。</p>
+<h2>我们收集什么</h2>
 <p>LinguaFlow 不设账户、不含统计或广告 SDK，也不向开发者上传任何数据。你的翻译历史、收藏、术语库、草稿与设置全部保存在你自己设备上的应用沙盒内（可随时在「设置」中导出备份或清空历史）。</p>
-<h3>翻译文本去了哪里</h3>
+<h2>翻译文本去了哪里</h2>
 <p>当你使用在线翻译引擎时，待翻译的文本会由应用直接发送到你在「设置」中启用的服务（Google 翻译、MyMemory、LibreTranslate、DeepL、OpenAI 兼容大模型、百度翻译等），这些服务各自的隐私政策适用于该次传输。离线词典与常用语手册完全在本机运行，不联网。只需离线使用时，可在设置中关闭所有在线引擎。</p>
-<h3>API 密钥</h3>
+<h2>API 密钥</h2>
 <p>你填写的引擎密钥仅保存在本机设置文件中，仅用于向对应服务发起请求；应用的备份导出默认不包含密钥。</p>
-<h3>系统权限</h3>
+<h2>系统权限</h2>
 <p>应用不请求相机、麦克风、通讯录或位置权限。语音朗读使用系统自带的语音合成；「分享到译流」/「翻译选中文字」仅接收你主动分享的文字。</p>
-<h3>儿童</h3>
+<h2>儿童</h2>
 <p>本应用面向一般用户，不针对 13 岁以下儿童收集任何信息。</p>
-<h3>联系方式</h3>
+<h2>联系方式</h2>
 <p>如有疑问，请通过应用商店页面的开发者联系方式与我们联系。</p>
-</section>
-
-<section>
-<h2>English</h2>
-<h3>What we collect</h3>
+</article>
+<article class="en" lang="en">
+<h1>LinguaFlow Privacy Policy</h1>
+<p class="meta">Effective date: 2026-09-21. Applies to iOS, Android and desktop.</p>
+<h2>What we collect</h2>
 <p>LinguaFlow has no accounts, no analytics or advertising SDKs, and never uploads anything to the developer. Your translation history, favourites, glossary, drafts and settings stay in the app's sandbox on your own device (you can export a backup or clear the history from Settings at any time).</p>
-<h3>Where translated text goes</h3>
+<h2>Where translated text goes</h2>
 <p>When you use an online engine, the text you translate is sent directly from the app to the services you enabled in Settings (Google Translate, MyMemory, LibreTranslate, DeepL, an OpenAI-compatible LLM, Baidu Translate, …); each service's own privacy policy applies to that transfer. The offline dictionary and phrasebook run entirely on your device. Disable every online engine in Settings if you only want offline use.</p>
-<h3>API keys</h3>
+<h2>API keys</h2>
 <p>Keys you enter are stored only in the app's local settings and are used solely to call the corresponding service; exported backups omit them by default.</p>
-<h3>Permissions</h3>
+<h2>Permissions</h2>
 <p>The app does not request the camera, microphone, contacts or location. Read-aloud uses the system speech synthesizer; "Share to LinguaFlow" / "Translate selection" only receive text you deliberately share.</p>
-<h3>Children</h3>
+<h2>Children</h2>
 <p>The app is intended for a general audience and does not knowingly collect information from children under 13.</p>
-<h3>Contact</h3>
+<h2>Contact</h2>
 <p>Questions? Reach us through the developer contact on the app store listing.</p>
-</section>
+</article>
+</main>
+
+<footer class="site-foot"><div class="wrap">
+  <span>© 2026 LinguaFlow</span>
+  <a href="./"><span class="zh">首页</span><span class="en">Home</span></a>
+  <a href="privacy.html"><span class="zh">隐私政策</span><span class="en">Privacy policy</span></a>
+  <a href="portfolio.html"><span class="zh">关于开发者</span><span class="en">About the developer</span></a>
+</div></footer>
+<div class="toast" id="toast" role="status"></div>
 </body>
 </html>

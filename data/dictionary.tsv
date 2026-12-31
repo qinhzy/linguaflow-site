@@ -1,0 +1,464 @@
+# LinguaFlow built-in English-Chinese dictionary
+# word	pos	phonetic	meanings (；separated)	example_en	example_zh
+hello	int.	/həˈləʊ/	你好；喂（打招呼）	Hello, how are you?	你好，你好吗？
+hi	int.	/haɪ/	嗨；你好	Hi there!	嗨！
+goodbye	int.	/ɡʊdˈbaɪ/	再见	Goodbye and good luck!	再见，祝你好运！
+bye	int.	/baɪ/	再见（口语）	Bye, see you tomorrow.	再见，明天见。
+please	adv.	/pliːz/	请；拜托	Please sit down.	请坐。
+thank	v.	/θæŋk/	感谢；谢谢	Thank you for your help.	感谢你的帮助。
+thanks	n.	/θæŋks/	谢谢；感谢	Thanks a lot!	多谢！
+sorry	adj.	/ˈsɒri/	对不起的；抱歉的；遗憾的	Sorry, I'm late.	对不起，我迟到了。
+excuse	v.	/ɪkˈskjuːz/	原谅；借口（n.）	Excuse me, where is the station?	打扰一下，车站在哪里？
+welcome	adj.	/ˈwelkəm/	受欢迎的；欢迎（v./n.）	You're welcome.	不客气。
+yes	adv.	/jes/	是；是的	Yes, I agree.	是的，我同意。
+no	adv.	/nəʊ/	不；没有；不是	No, thank you.	不，谢谢。
+maybe	adv.	/ˈmeɪbi/	也许；可能	Maybe tomorrow.	也许明天吧。
+okay	adj.	/əʊˈkeɪ/	好的；可以的；还行	Okay, let's go.	好的，我们走。
+good	adj.	/ɡʊd/	好的；优质的；善良的	This is a good book.	这是一本好书。
+bad	adj.	/bæd/	坏的；糟糕的；有害的	The weather is bad today.	今天天气很糟。
+morning	n.	/ˈmɔːnɪŋ/	早晨；上午	Good morning!	早上好！
+afternoon	n.	/ˌɑːftəˈnuːn/	下午	See you this afternoon.	今天下午见。
+evening	n.	/ˈiːvnɪŋ/	傍晚；晚上	Good evening, everyone.	大家晚上好。
+night	n.	/naɪt/	夜晚；夜间	Good night!	晚安！
+today	adv.	/təˈdeɪ/	今天	What day is it today?	今天星期几？
+tomorrow	adv.	/təˈmɒrəʊ/	明天	Let's meet tomorrow.	我们明天见面吧。
+yesterday	adv.	/ˈjestədeɪ/	昨天	I saw him yesterday.	我昨天见到他了。
+now	adv.	/naʊ/	现在；立刻	I have to go now.	我现在得走了。
+later	adv.	/ˈleɪtə/	稍后；后来	I'll call you later.	我稍后给你打电话。
+always	adv.	/ˈɔːlweɪz/	总是；永远	She is always on time.	她总是很准时。
+never	adv.	/ˈnevə/	从不；决不	I never give up.	我从不放弃。
+often	adv.	/ˈɒfn/	经常；常常	We often eat out.	我们经常在外面吃饭。
+sometimes	adv.	/ˈsʌmtaɪmz/	有时；偶尔	Sometimes I read at night.	我有时在晚上看书。
+time	n.	/taɪm/	时间；时刻；次数；时代	What time is it?	现在几点了？
+day	n.	/deɪ/	天；日子；白天	Have a nice day!	祝你有美好的一天！
+week	n.	/wiːk/	周；星期	See you next week.	下周见。
+month	n.	/mʌnθ/	月；月份	I was born last month.	我上个月出生的。
+year	n.	/jɪə/	年；年度	Happy New Year!	新年快乐！
+hour	n.	/ˈaʊə/	小时	It takes about an hour.	大约需要一个小时。
+minute	n.	/ˈmɪnɪt/	分钟；一会儿	Wait a minute.	等一下。
+second	n.	/ˈsekənd/	秒；第二（adj.）	Just a second.	稍等一秒。
+people	n.	/ˈpiːpl/	人；人们；民族	Many people like music.	很多人喜欢音乐。
+person	n.	/ˈpɜːsn/	人；个人	He is a kind person.	他是一个善良的人。
+man	n.	/mæn/	男人；人类	The man is tall.	那个男人很高。
+woman	n.	/ˈwʊmən/	女人；妇女	She is a strong woman.	她是一位坚强的女性。
+child	n.	/tʃaɪld/	孩子；儿童	The child is sleeping.	孩子在睡觉。
+children	n.	/ˈtʃɪldrən/	孩子们（child 的复数）	Children love stories.	孩子们喜欢故事。
+friend	n.	/frend/	朋友；友人	She is my best friend.	她是我最好的朋友。
+family	n.	/ˈfæməli/	家庭；家人	Family comes first.	家庭第一。
+mother	n.	/ˈmʌðə/	母亲；妈妈	My mother is a teacher.	我妈妈是一名老师。
+father	n.	/ˈfɑːðə/	父亲；爸爸	His father is a doctor.	他父亲是医生。
+brother	n.	/ˈbrʌðə/	兄弟；哥哥；弟弟	I have one brother.	我有一个兄弟。
+sister	n.	/ˈsɪstə/	姐妹；姐姐；妹妹	My sister lives in Shanghai.	我姐姐住在上海。
+teacher	n.	/ˈtiːtʃə/	教师；老师	The teacher is patient.	这位老师很有耐心。
+student	n.	/ˈstjuːdnt/	学生	I am a university student.	我是一名大学生。
+doctor	n.	/ˈdɒktə/	医生；博士	You should see a doctor.	你应该去看医生。
+work	v.	/wɜːk/	工作；运转；起作用；工作（n.）	I work from home.	我在家工作。
+job	n.	/dʒɒb/	工作；职业；任务	She got a new job.	她找到了一份新工作。
+school	n.	/skuːl/	学校；学院	School starts at eight.	学校八点开始上课。
+home	n.	/həʊm/	家；家乡；住所	Welcome home!	欢迎回家！
+house	n.	/haʊs/	房子；住宅	They bought a new house.	他们买了一栋新房子。
+city	n.	/ˈsɪti/	城市；都市	Beijing is a big city.	北京是一座大城市。
+country	n.	/ˈkʌntri/	国家；乡村	China is a large country.	中国是一个大国。
+world	n.	/wɜːld/	世界；地球；领域	Hello, world!	你好，世界！
+water	n.	/ˈwɔːtə/	水；浇水（v.）	Can I have some water?	我可以喝点水吗？
+food	n.	/fuːd/	食物；食品	Chinese food is delicious.	中国菜很美味。
+eat	v.	/iːt/	吃；进食	Let's eat lunch.	我们吃午饭吧。
+drink	v.	/drɪŋk/	喝；饮料（n.）	Drink more water.	多喝水。
+tea	n.	/tiː/	茶；茶叶	Would you like some tea?	你想喝点茶吗？
+coffee	n.	/ˈkɒfi/	咖啡	I need a coffee.	我需要一杯咖啡。
+rice	n.	/raɪs/	米饭；大米	I eat rice every day.	我每天吃米饭。
+bread	n.	/bred/	面包	Fresh bread smells great.	新鲜面包闻起来很香。
+apple	n.	/ˈæpl/	苹果	An apple a day keeps the doctor away.	一天一苹果，医生远离我。
+fruit	n.	/fruːt/	水果；果实；成果	Eat more fruit.	多吃水果。
+meat	n.	/miːt/	肉；肉类	I don't eat meat.	我不吃肉。
+restaurant	n.	/ˈrestrɒnt/	餐厅；饭店	This restaurant is famous.	这家餐厅很有名。
+menu	n.	/ˈmenjuː/	菜单；菜谱	Can I see the menu?	我可以看看菜单吗？
+delicious	adj.	/dɪˈlɪʃəs/	美味的；可口的	The soup is delicious.	这汤很美味。
+hungry	adj.	/ˈhʌŋɡri/	饥饿的；渴望的	I'm so hungry.	我好饿。
+money	n.	/ˈmʌni/	钱；货币；财富	Time is money.	时间就是金钱。
+price	n.	/praɪs/	价格；代价	What's the price?	价格是多少？
+buy	v.	/baɪ/	买；购买	I want to buy a gift.	我想买一份礼物。
+sell	v.	/sel/	卖；销售	They sell fresh fruit.	他们卖新鲜水果。
+pay	v.	/peɪ/	支付；付款	Can I pay by card?	我可以用卡支付吗？
+shop	n.	/ʃɒp/	商店；购物（v.）	The shop opens at nine.	商店九点开门。
+market	n.	/ˈmɑːkɪt/	市场；集市	The market is crowded.	市场很拥挤。
+expensive	adj.	/ɪkˈspensɪv/	昂贵的	It is too expensive.	太贵了。
+cheap	adj.	/tʃiːp/	便宜的；廉价的	The tickets are cheap.	票很便宜。
+free	adj.	/friː/	免费的；自由的；空闲的	The app is free.	这个应用是免费的。
+car	n.	/kɑː/	汽车；轿车	He drives a red car.	他开一辆红色的车。
+bus	n.	/bʌs/	公共汽车；巴士	Take the bus to school.	乘公交车去学校。
+train	n.	/treɪn/	火车；训练（v.）	The train leaves at six.	火车六点出发。
+plane	n.	/pleɪn/	飞机	The plane is landing.	飞机正在降落。
+airport	n.	/ˈeəpɔːt/	机场	How far is the airport?	机场有多远？
+station	n.	/ˈsteɪʃn/	车站；站点	Where is the train station?	火车站在哪里？
+ticket	n.	/ˈtɪkɪt/	票；车票；罚单	One ticket to Shanghai, please.	请给我一张去上海的票。
+hotel	n.	/həʊˈtel/	酒店；旅馆	The hotel is near the beach.	酒店靠近海滩。
+travel	v.	/ˈtrævl/	旅行；出行；旅行（n.）	I love to travel.	我喜欢旅行。
+trip	n.	/trɪp/	旅行；出行；绊倒（v.）	Have a good trip!	一路顺风！
+map	n.	/mæp/	地图	Look at the map.	看看地图。
+road	n.	/rəʊd/	路；道路	The road is closed.	这条路封了。
+street	n.	/striːt/	街道	The shop is on Main Street.	商店在主街上。
+left	adj.	/left/	左边的；剩下的	Turn left here.	在这里左转。
+right	adj.	/raɪt/	右边的；正确的；权利（n.）	You are right.	你是对的。
+straight	adv.	/streɪt/	直接地；笔直地	Go straight ahead.	一直往前走。
+near	adj.	/nɪə/	近的；附近的	The bank is near here.	银行就在附近。
+far	adj.	/fɑː/	远的；遥远的	It's not far.	不远。
+where	adv.	/weə/	在哪里；到哪里	Where are you from?	你来自哪里？
+when	adv.	/wen/	什么时候；当……时	When does it start?	什么时候开始？
+what	pron.	/wɒt/	什么；多么	What is this?	这是什么？
+who	pron.	/huː/	谁	Who is that?	那是谁？
+why	adv.	/waɪ/	为什么	Why are you late?	你为什么迟到？
+how	adv.	/haʊ/	怎样；如何；多么	How does it work?	它是怎么运作的？
+which	pron.	/wɪtʃ/	哪一个；哪些	Which one do you like?	你喜欢哪一个？
+I	pron.	/aɪ/	我	I am a student.	我是一名学生。
+you	pron.	/juː/	你；你们	Nice to meet you.	很高兴见到你。
+he	pron.	/hiː/	他	He is my brother.	他是我哥哥。
+she	pron.	/ʃiː/	她	She is a nurse.	她是一名护士。
+it	pron.	/ɪt/	它；这；那	It is raining.	正在下雨。
+we	pron.	/wiː/	我们	We are friends.	我们是朋友。
+they	pron.	/ðeɪ/	他们；她们；它们	They are coming.	他们要来了。
+this	pron.	/ðɪs/	这；这个	This is my bag.	这是我的包。
+that	pron.	/ðæt/	那；那个	That sounds great.	听起来不错。
+here	adv.	/hɪə/	这里；在这里	Come here, please.	请到这里来。
+there	adv.	/ðeə/	那里；在那里	Put it over there.	把它放在那边。
+name	n.	/neɪm/	名字；名称；命名（v.）	What's your name?	你叫什么名字？
+age	n.	/eɪdʒ/	年龄；时代	What's your age?	你多大了？
+love	v.	/lʌv/	爱；喜欢；爱（n.）	I love you.	我爱你。
+like	v.	/laɪk/	喜欢；像（prep.）	I like music.	我喜欢音乐。
+want	v.	/wɒnt/	想要；需要	I want to learn Chinese.	我想学中文。
+need	v.	/niːd/	需要；必需	We need more time.	我们需要更多时间。
+know	v.	/nəʊ/	知道；认识；了解	I don't know.	我不知道。
+think	v.	/θɪŋk/	想；认为；思考	I think so.	我想是的。
+understand	v.	/ˌʌndəˈstænd/	理解；明白	Do you understand?	你明白吗？
+speak	v.	/spiːk/	说；讲；发言	Do you speak English?	你会说英语吗？
+say	v.	/seɪ/	说；讲	What did you say?	你说什么？
+talk	v.	/tɔːk/	谈话；交谈	Let's talk later.	我们稍后再谈。
+tell	v.	/tel/	告诉；讲述	Tell me the truth.	告诉我真相。
+ask	v.	/ɑːsk/	问；请求	May I ask a question?	我可以问个问题吗？
+answer	n.	/ˈɑːnsə/	回答；答案；回答（v.）	The answer is yes.	答案是肯定的。
+question	n.	/ˈkwestʃən/	问题；疑问	Good question!	好问题！
+help	v.	/help/	帮助；帮忙（n.）	Can you help me?	你能帮我吗？
+learn	v.	/lɜːn/	学习；学会	I am learning Chinese.	我在学中文。
+study	v.	/ˈstʌdi/	学习；研究	She studies hard.	她学习很努力。
+teach	v.	/tiːtʃ/	教；教导	He teaches English.	他教英语。
+read	v.	/riːd/	读；阅读	I read every night.	我每晚都阅读。
+write	v.	/raɪt/	写；书写	Write your name here.	在这里写下你的名字。
+listen	v.	/ˈlɪsn/	听；倾听	Listen carefully.	仔细听。
+see	v.	/siː/	看见；明白；见面	See you soon!	很快再见！
+look	v.	/lʊk/	看；看起来	Look at this photo.	看看这张照片。
+watch	v.	/wɒtʃ/	观看；注视；手表（n.）	Let's watch a movie.	我们看电影吧。
+come	v.	/kʌm/	来；到达	Come in, please.	请进。
+go	v.	/ɡəʊ/	去；走；进行	Let's go home.	我们回家吧。
+walk	v.	/wɔːk/	走；散步	I walk to work.	我走路上班。
+run	v.	/rʌn/	跑；运行；经营	He runs every morning.	他每天早上跑步。
+sit	v.	/sɪt/	坐	Please sit here.	请坐这里。
+stand	v.	/stænd/	站；忍受	Stand up, please.	请站起来。
+sleep	v.	/sliːp/	睡觉；睡眠（n.）	I need to sleep.	我需要睡觉。
+wake	v.	/weɪk/	醒来；唤醒	I wake up at seven.	我七点醒来。
+open	v.	/ˈəʊpən/	打开；开放的（adj.）	Open the door.	开门。
+close	v.	/kləʊz/	关闭；结束；近的（adj.）	Please close the window.	请关上窗户。
+start	v.	/stɑːt/	开始；启动	Let's start now.	我们现在开始。
+begin	v.	/bɪˈɡɪn/	开始；着手	The show begins at eight.	演出八点开始。
+finish	v.	/ˈfɪnɪʃ/	完成；结束	Did you finish your work?	你完成工作了吗？
+stop	v.	/stɒp/	停止；阻止；车站（n.）	Stop here, please.	请在这里停。
+wait	v.	/weɪt/	等待	Please wait a moment.	请稍等。
+try	v.	/traɪ/	尝试；努力	Let me try.	让我试试。
+use	v.	/juːz/	使用；利用	How do I use this?	我怎么使用这个？
+make	v.	/meɪk/	制作；做；使得	Let's make a plan.	我们制定一个计划吧。
+do	v.	/duː/	做；干；办	What do you do?	你做什么工作？
+get	v.	/ɡet/	得到；获得；变得	I got a present.	我收到一份礼物。
+give	v.	/ɡɪv/	给；给予	Give me a hand.	帮我一把。
+take	v.	/teɪk/	拿；带走；乘坐；花费	Take your time.	慢慢来。
+bring	v.	/brɪŋ/	带来；拿来	Bring your umbrella.	带上你的雨伞。
+put	v.	/pʊt/	放置；安放	Put it on the table.	把它放在桌子上。
+find	v.	/faɪnd/	找到；发现	I can't find my keys.	我找不到我的钥匙。
+lose	v.	/luːz/	丢失；失去；输	Don't lose hope.	不要失去希望。
+keep	v.	/kiːp/	保持；保留；继续	Keep going!	继续加油！
+call	v.	/kɔːl/	打电话；叫；称呼	Call me tonight.	今晚给我打电话。
+meet	v.	/miːt/	遇见；会面	Nice to meet you.	很高兴见到你。
+leave	v.	/liːv/	离开；留下	I have to leave now.	我现在得走了。
+arrive	v.	/əˈraɪv/	到达；抵达	We arrived late.	我们到得很晚。
+return	v.	/rɪˈtɜːn/	返回；归还	I will return soon.	我很快就回来。
+send	v.	/send/	发送；寄	Send me an email.	给我发邮件。
+receive	v.	/rɪˈsiːv/	收到；接收	I received your message.	我收到了你的消息。
+show	v.	/ʃəʊ/	展示；显示；演出（n.）	Show me the way.	带我去。
+play	v.	/pleɪ/	玩；播放；演奏；比赛	Children play outside.	孩子们在外面玩。
+win	v.	/wɪn/	赢；获胜	We won the game.	我们赢了比赛。
+change	v.	/tʃeɪndʒ/	改变；更换；零钱（n.）	Things change.	事物会变化。
+move	v.	/muːv/	移动；搬家；感动	We moved to Shenzhen.	我们搬到了深圳。
+live	v.	/lɪv/	居住；生活；活着	Where do you live?	你住在哪里？
+die	v.	/daɪ/	死；死亡	Old habits die hard.	旧习难改。
+feel	v.	/fiːl/	感觉；觉得；触摸	I feel great today.	我今天感觉很好。
+happy	adj.	/ˈhæpi/	快乐的；幸福的；满意的	I'm happy to see you.	见到你我很高兴。
+sad	adj.	/sæd/	悲伤的；难过的	Why are you sad?	你为什么难过？
+angry	adj.	/ˈæŋɡri/	生气的；愤怒的	Don't be angry.	别生气。
+tired	adj.	/ˈtaɪəd/	疲倦的；厌烦的	I'm tired after work.	下班后我很累。
+afraid	adj.	/əˈfreɪd/	害怕的；担心的	Don't be afraid.	别害怕。
+excited	adj.	/ɪkˈsaɪtɪd/	兴奋的；激动的	I'm so excited!	我太兴奋了！
+surprised	adj.	/səˈpraɪzd/	惊讶的；吃惊的	I was surprised.	我很惊讶。
+beautiful	adj.	/ˈbjuːtɪfl/	美丽的；漂亮的	What a beautiful day!	多美好的一天！
+ugly	adj.	/ˈʌɡli/	丑陋的；难看的	It's an ugly building.	那是一座难看的建筑。
+big	adj.	/bɪɡ/	大的；重要的	It's a big city.	这是一座大城市。
+small	adj.	/smɔːl/	小的；少的	A small gift for you.	送你一份小礼物。
+large	adj.	/lɑːdʒ/	大的；巨大的	A large coffee, please.	请给我一大杯咖啡。
+long	adj.	/lɒŋ/	长的；长久的	It was a long day.	这是漫长的一天。
+short	adj.	/ʃɔːt/	短的；矮的；短缺的	Keep it short.	简短一点。
+tall	adj.	/tɔːl/	高的	He is very tall.	他很高。
+high	adj.	/haɪ/	高的；高度的	The mountain is high.	这座山很高。
+low	adj.	/ləʊ/	低的；矮的	The price is low.	价格很低。
+new	adj.	/njuː/	新的；新鲜的	I bought a new phone.	我买了一部新手机。
+old	adj.	/əʊld/	老的；旧的；年老的	This is an old book.	这是一本旧书。
+young	adj.	/jʌŋ/	年轻的；幼小的	She is young and smart.	她年轻又聪明。
+hot	adj.	/hɒt/	热的；辣的；热门的	It's hot today.	今天很热。
+cold	adj.	/kəʊld/	冷的；寒冷的；感冒（n.）	I caught a cold.	我感冒了。
+warm	adj.	/wɔːm/	温暖的；热情的	The room is warm.	房间很暖和。
+cool	adj.	/kuːl/	凉爽的；酷的；冷静的	That's cool!	太酷了！
+fast	adj.	/fɑːst/	快的；迅速地（adv.）	The car is fast.	这辆车很快。
+slow	adj.	/sləʊ/	慢的；缓慢的	Slow down, please.	请慢一点。
+easy	adj.	/ˈiːzi/	容易的；轻松的	It's easy to learn.	这很容易学。
+difficult	adj.	/ˈdɪfɪkəlt/	困难的；艰难的	The exam was difficult.	考试很难。
+hard	adj.	/hɑːd/	困难的；硬的；努力地（adv.）	Work hard, play hard.	努力工作，尽情玩乐。
+important	adj.	/ɪmˈpɔːtnt/	重要的；重大的	This is very important.	这非常重要。
+interesting	adj.	/ˈɪntrəstɪŋ/	有趣的；有意思的	An interesting idea.	一个有趣的想法。
+boring	adj.	/ˈbɔːrɪŋ/	无聊的；乏味的	The movie was boring.	这部电影很无聊。
+strong	adj.	/strɒŋ/	强壮的；强烈的	He is very strong.	他很强壮。
+weak	adj.	/wiːk/	虚弱的；弱的	I feel weak.	我感觉虚弱。
+rich	adj.	/rɪtʃ/	富有的；丰富的	She became rich.	她变得富有了。
+poor	adj.	/pɔː/	贫穷的；可怜的；差的	Poor guy!	可怜的家伙！
+clean	adj.	/kliːn/	干净的；清洁（v.）	Keep the room clean.	保持房间干净。
+dirty	adj.	/ˈdɜːti/	脏的；污秽的	My shoes are dirty.	我的鞋子脏了。
+busy	adj.	/ˈbɪzi/	忙的；繁忙的	I am busy today.	我今天很忙。
+ready	adj.	/ˈredi/	准备好的；乐意的	Are you ready?	你准备好了吗？
+sure	adj.	/ʃʊə/	确定的；当然（adv.）	Sure, no problem.	当然，没问题。
+true	adj.	/truː/	真实的；正确的	Is it true?	是真的吗？
+wrong	adj.	/rɒŋ/	错误的；不对的	Something is wrong.	出了点问题。
+same	adj.	/seɪm/	相同的；同样的	We have the same idea.	我们有同样的想法。
+different	adj.	/ˈdɪfrənt/	不同的；各种的	They are different.	它们是不同的。
+possible	adj.	/ˈpɒsəbl/	可能的；可行的	Anything is possible.	一切皆有可能。
+red	adj.	/red/	红色的；红色（n.）	I like red roses.	我喜欢红玫瑰。
+blue	adj.	/bluː/	蓝色的；忧郁的	The sky is blue.	天空是蓝色的。
+green	adj.	/ɡriːn/	绿色的；环保的	Green tea is healthy.	绿茶很健康。
+yellow	adj.	/ˈjeləʊ/	黄色的	A yellow flower.	一朵黄色的花。
+black	adj.	/blæk/	黑色的	He wears black.	他穿黑色的衣服。
+white	adj.	/waɪt/	白色的	White snow covers the hills.	白雪覆盖山丘。
+color	n.	/ˈkʌlə/	颜色；色彩	What color is it?	它是什么颜色？
+one	num.	/wʌn/	一；一个	One more, please.	请再来一个。
+two	num.	/tuː/	二；两个	Two tickets, please.	请给两张票。
+three	num.	/θriː/	三	Three days later.	三天后。
+four	num.	/fɔː/	四	Four seasons.	四季。
+five	num.	/faɪv/	五	Five minutes.	五分钟。
+six	num.	/sɪks/	六	Six o'clock.	六点钟。
+seven	num.	/ˈsevn/	七	Seven days a week.	一周七天。
+eight	num.	/eɪt/	八	Eight hours of sleep.	八小时睡眠。
+nine	num.	/naɪn/	九	Nine planets.	九大行星。
+ten	num.	/ten/	十	Ten years ago.	十年前。
+hundred	num.	/ˈhʌndrəd/	一百	A hundred people.	一百个人。
+thousand	num.	/ˈθaʊznd/	一千	Ten thousand yuan.	一万元。
+million	num.	/ˈmɪljən/	百万	Millions of users.	数百万用户。
+first	adj.	/fɜːst/	第一的；首先（adv.）	First things first.	先做重要的事。
+last	adj.	/lɑːst/	最后的；上一个；持续（v.）	Last night I slept well.	昨晚我睡得很好。
+next	adj.	/nekst/	下一个；紧接着	Next stop, please.	请在下一站停。
+many	adj.	/ˈmeni/	许多的；多的	Many thanks.	多谢。
+much	adj.	/mʌtʃ/	大量的；非常（adv.）	Thank you very much.	非常感谢。
+more	adj.	/mɔː/	更多的；更（adv.）	Tell me more.	多告诉我一些。
+less	adj.	/les/	更少的；较少（adv.）	Less is more.	少即是多。
+all	adj.	/ɔːl/	所有的；全部	All is well.	一切都好。
+some	adj.	/sʌm/	一些；某些	Some people agree.	有些人同意。
+any	adj.	/ˈeni/	任何的；一些	Any questions?	有问题吗？
+every	adj.	/ˈevri/	每一个；每	Every day counts.	每一天都很重要。
+other	adj.	/ˈʌðə/	其他的；另外的	The other side.	另一边。
+another	adj.	/əˈnʌðə/	另一个；再一个	Another cup of tea?	再来一杯茶？
+body	n.	/ˈbɒdi/	身体；主体	Keep your body healthy.	保持身体健康。
+head	n.	/hed/	头；头部；领导	My head hurts.	我头疼。
+hand	n.	/hænd/	手；指针	Raise your hand.	举手。
+eye	n.	/aɪ/	眼睛	She has blue eyes.	她有蓝色的眼睛。
+heart	n.	/hɑːt/	心；心脏；内心	Follow your heart.	跟随你的心。
+health	n.	/helθ/	健康；卫生	Health is wealth.	健康就是财富。
+hospital	n.	/ˈhɒspɪtl/	医院	He is in the hospital.	他在医院里。
+medicine	n.	/ˈmedsn/	药；医学	Take this medicine twice a day.	这药一天吃两次。
+sick	adj.	/sɪk/	生病的；恶心的	I feel sick.	我觉得不舒服。
+pain	n.	/peɪn/	疼痛；痛苦	I have a pain in my back.	我背疼。
+weather	n.	/ˈweðə/	天气	How's the weather?	天气怎么样？
+rain	n.	/reɪn/	雨；下雨（v.）	It looks like rain.	看起来要下雨了。
+snow	n.	/snəʊ/	雪；下雪（v.）	It snowed last night.	昨晚下雪了。
+sun	n.	/sʌn/	太阳；阳光	The sun is shining.	阳光明媚。
+wind	n.	/wɪnd/	风	The wind is strong.	风很大。
+cloud	n.	/klaʊd/	云；云计算	The clouds are grey.	云是灰色的。
+sky	n.	/skaɪ/	天空	The sky is clear.	天空晴朗。
+sea	n.	/siː/	海；海洋	I live by the sea.	我住在海边。
+mountain	n.	/ˈmaʊntən/	山；山脉	We climbed the mountain.	我们爬了山。
+river	n.	/ˈrɪvə/	河；江	The river is wide.	这条河很宽。
+tree	n.	/triː/	树；树木	A tall tree.	一棵高大的树。
+flower	n.	/ˈflaʊə/	花；花朵	These flowers are lovely.	这些花很可爱。
+animal	n.	/ˈænɪml/	动物	Pandas are animals.	熊猫是动物。
+dog	n.	/dɒɡ/	狗	The dog is friendly.	这只狗很友好。
+cat	n.	/kæt/	猫	The cat sleeps all day.	这只猫整天睡觉。
+bird	n.	/bɜːd/	鸟	Birds can fly.	鸟会飞。
+fish	n.	/fɪʃ/	鱼；钓鱼（v.）	Fish live in water.	鱼生活在水中。
+book	n.	/bʊk/	书；预订（v.）	I read a good book.	我读了一本好书。
+paper	n.	/ˈpeɪpə/	纸；论文；报纸	A piece of paper.	一张纸。
+pen	n.	/pen/	笔；钢笔	May I borrow your pen?	我可以借你的笔吗？
+letter	n.	/ˈletə/	信；字母	I wrote a letter.	我写了一封信。
+word	n.	/wɜːd/	词；单词；话	What does this word mean?	这个词是什么意思？
+language	n.	/ˈlæŋɡwɪdʒ/	语言	How many languages do you speak?	你会说几种语言？
+English	n.	/ˈɪŋɡlɪʃ/	英语；英国的（adj.）	I speak English.	我说英语。
+Chinese	n.	/ˌtʃaɪˈniːz/	中文；中国人；中国的（adj.）	Chinese is beautiful.	中文很美。
+translate	v.	/trænzˈleɪt/	翻译；转化	Please translate this sentence.	请翻译这个句子。
+translation	n.	/trænzˈleɪʃn/	翻译；译文	The translation is accurate.	这个翻译很准确。
+meaning	n.	/ˈmiːnɪŋ/	意思；含义；意义	What's the meaning of life?	生命的意义是什么？
+sentence	n.	/ˈsentəns/	句子；判决	Make a sentence.	造一个句子。
+music	n.	/ˈmjuːzɪk/	音乐	I love music.	我喜欢音乐。
+song	n.	/sɒŋ/	歌曲	Sing a song.	唱首歌。
+movie	n.	/ˈmuːvi/	电影	Let's watch a movie.	我们看电影吧。
+game	n.	/ɡeɪm/	游戏；比赛	Let's play a game.	我们玩个游戏吧。
+sport	n.	/spɔːt/	运动；体育	Sport is good for health.	运动有益健康。
+picture	n.	/ˈpɪktʃə/	图片；照片；画	Take a picture.	拍张照。
+photo	n.	/ˈfəʊtəʊ/	照片	A nice photo!	一张好照片！
+art	n.	/ɑːt/	艺术；美术	Art is everywhere.	艺术无处不在。
+story	n.	/ˈstɔːri/	故事；报道	Tell me a story.	给我讲个故事。
+news	n.	/njuːz/	新闻；消息	Good news!	好消息！
+computer	n.	/kəmˈpjuːtə/	计算机；电脑	Turn on the computer.	打开电脑。
+phone	n.	/fəʊn/	电话；手机	Where is my phone?	我的手机在哪儿？
+internet	n.	/ˈɪntənet/	互联网；网络	The internet is slow.	网络很慢。
+software	n.	/ˈsɒftweə/	软件	Update the software.	更新软件。
+program	n.	/ˈprəʊɡræm/	程序；节目；计划	Run the program.	运行程序。
+code	n.	/kəʊd/	代码；编码；密码	Write clean code.	编写整洁的代码。
+data	n.	/ˈdeɪtə/	数据；资料	Data is valuable.	数据很有价值。
+file	n.	/faɪl/	文件；档案	Save the file.	保存文件。
+email	n.	/ˈiːmeɪl/	电子邮件	Send me an email.	给我发电邮。
+message	n.	/ˈmesɪdʒ/	消息；信息	I got your message.	我收到了你的消息。
+password	n.	/ˈpɑːswɜːd/	密码	Enter your password.	输入你的密码。
+network	n.	/ˈnetwɜːk/	网络；人际网	The network is down.	网络断了。
+system	n.	/ˈsɪstəm/	系统；体系	The system is running.	系统正在运行。
+design	n.	/dɪˈzaɪn/	设计；设计（v.）	I love this design.	我喜欢这个设计。
+technology	n.	/tekˈnɒlədʒi/	技术；科技	Technology changes lives.	科技改变生活。
+science	n.	/ˈsaɪəns/	科学	Science is fascinating.	科学很迷人。
+company	n.	/ˈkʌmpəni/	公司；陪伴	I work for a tech company.	我在一家科技公司工作。
+business	n.	/ˈbɪznəs/	商业；生意；事务	Business is good.	生意不错。
+meeting	n.	/ˈmiːtɪŋ/	会议；会面	The meeting starts at ten.	会议十点开始。
+project	n.	/ˈprɒdʒekt/	项目；工程	The project is done.	项目完成了。
+plan	n.	/plæn/	计划；打算（v.）	What's the plan?	计划是什么？
+idea	n.	/aɪˈdɪə/	想法；主意	Great idea!	好主意！
+problem	n.	/ˈprɒbləm/	问题；难题	No problem.	没问题。
+result	n.	/rɪˈzʌlt/	结果；成果	The results are in.	结果出来了。
+success	n.	/səkˈses/	成功	Success takes effort.	成功需要努力。
+customer	n.	/ˈkʌstəmə/	顾客；客户	The customer is always right.	顾客永远是对的。
+service	n.	/ˈsɜːvɪs/	服务；服务业	The service was excellent.	服务非常好。
+product	n.	/ˈprɒdʌkt/	产品；成果	A new product launch.	新产品发布。
+quality	n.	/ˈkwɒləti/	质量；品质	Quality matters.	质量很重要。
+office	n.	/ˈɒfɪs/	办公室；职务	I'm at the office.	我在办公室。
+manager	n.	/ˈmænɪdʒə/	经理；管理者	Talk to the manager.	和经理谈谈。
+report	n.	/rɪˈpɔːt/	报告；报道（v.）	Send me the report.	把报告发给我。
+government	n.	/ˈɡʌvənmənt/	政府	The government announced a plan.	政府宣布了一项计划。
+law	n.	/lɔː/	法律；法规	Obey the law.	遵守法律。
+history	n.	/ˈhɪstri/	历史	History repeats itself.	历史会重演。
+culture	n.	/ˈkʌltʃə/	文化	Chinese culture is rich.	中国文化丰富多彩。
+future	n.	/ˈfjuːtʃə/	未来；将来	The future is bright.	未来是光明的。
+life	n.	/laɪf/	生活；生命；人生	Life is beautiful.	生活是美好的。
+dream	n.	/driːm/	梦；梦想；做梦（v.）	Follow your dreams.	追随你的梦想。
+hope	n.	/həʊp/	希望；希望（v.）	I hope you're well.	希望你一切都好。
+peace	n.	/piːs/	和平；安宁	Peace and love.	和平与爱。
+power	n.	/ˈpaʊə/	力量；权力；电力	Knowledge is power.	知识就是力量。
+door	n.	/dɔː/	门	Close the door.	关门。
+window	n.	/ˈwɪndəʊ/	窗户；窗口	Open the window.	打开窗户。
+room	n.	/ruːm/	房间；空间	This room is big.	这个房间很大。
+table	n.	/ˈteɪbl/	桌子；表格	Sit at the table.	坐在桌边。
+chair	n.	/tʃeə/	椅子；主席	Take a chair.	请坐。
+bed	n.	/bed/	床	Go to bed early.	早点睡觉。
+key	n.	/kiː/	钥匙；关键；按键	I lost my key.	我丢了钥匙。
+bag	n.	/bæɡ/	包；袋子	Carry the bag.	拿着包。
+clothes	n.	/kləʊðz/	衣服	Buy new clothes.	买新衣服。
+shoes	n.	/ʃuːz/	鞋子	Nice shoes!	鞋子不错！
+gift	n.	/ɡɪft/	礼物；天赋	A gift for you.	送你一份礼物。
+birthday	n.	/ˈbɜːθdeɪ/	生日	Happy birthday!	生日快乐！
+party	n.	/ˈpɑːti/	派对；聚会；政党	Come to my party.	来参加我的派对。
+holiday	n.	/ˈhɒlədeɪ/	假日；假期	Enjoy your holiday.	假期愉快。
+weekend	n.	/ˌwiːkˈend/	周末	Have a nice weekend.	周末愉快。
+festival	n.	/ˈfestɪvl/	节日；节庆	The Spring Festival is coming.	春节快到了。
+and	conj.	/ænd/	和；与；并且	You and I.	你和我。
+or	conj.	/ɔː/	或者；还是	Tea or coffee?	茶还是咖啡？
+but	conj.	/bʌt/	但是；然而	Small but strong.	小而强大。
+because	conj.	/bɪˈkɒz/	因为	I stayed because it rained.	因为下雨我留下了。
+if	conj.	/ɪf/	如果；是否	If you can, come early.	如果可以，早点来。
+so	conj.	/səʊ/	所以；如此；那么	So what?	那又怎样？
+with	prep.	/wɪð/	和……一起；用；带有	Come with me.	跟我来。
+without	prep.	/wɪˈðaʊt/	没有；不	Coffee without sugar.	不加糖的咖啡。
+for	prep.	/fɔː/	为了；给；因为	This is for you.	这是给你的。
+from	prep.	/frɒm/	从；来自	I'm from Beijing.	我来自北京。
+to	prep.	/tuː/	到；向；给	Go to school.	去上学。
+in	prep.	/ɪn/	在……里；在……期间	In the morning.	在早上。
+on	prep.	/ɒn/	在……上；关于	On the table.	在桌子上。
+at	prep.	/æt/	在（地点、时间）	At home.	在家。
+about	prep.	/əˈbaʊt/	关于；大约	Tell me about it.	跟我说说吧。
+very	adv.	/ˈveri/	非常；很	Very good.	非常好。
+really	adv.	/ˈrɪəli/	真正地；确实	Really? That's amazing.	真的吗？太棒了。
+also	adv.	/ˈɔːlsəʊ/	也；同样	I also like it.	我也喜欢。
+too	adv.	/tuː/	也；太	Me too.	我也是。
+only	adv.	/ˈəʊnli/	只；仅仅；唯一的（adj.）	Only one left.	只剩一个了。
+just	adv.	/dʒʌst/	刚刚；只是；正好	Just a moment.	稍等一下。
+still	adv.	/stɪl/	仍然；还	I still love you.	我仍然爱你。
+already	adv.	/ɔːlˈredi/	已经	I already know.	我已经知道了。
+again	adv.	/əˈɡen/	再一次；又	Try again.	再试一次。
+together	adv.	/təˈɡeðə/	一起；共同	Let's work together.	我们一起努力。
+can	v.	/kæn/	能；可以；会	I can swim.	我会游泳。
+could	v.	/kʊd/	能够（can 的过去式）；可以	Could you help me?	你能帮我吗？
+will	v.	/wɪl/	将要；愿意；意志（n.）	I will be there.	我会到的。
+would	v.	/wʊd/	将会；愿意（礼貌用语）	Would you like some tea?	你想喝点茶吗？
+should	v.	/ʃʊd/	应该；应当	You should rest.	你应该休息。
+must	v.	/mʌst/	必须；一定	You must try it.	你一定要试试。
+may	v.	/meɪ/	可以；可能	May I come in?	我可以进来吗？
+have	v.	/hæv/	有；拥有；吃；经历	I have two cats.	我有两只猫。
+be	v.	/biː/	是；存在；成为	Be happy.	开心点。
+how are you	phr.	—	你好吗；你怎么样	How are you today?	你今天好吗？
+nice to meet you	phr.	—	很高兴见到你	Nice to meet you, too.	我也很高兴见到你。
+thank you	phr.	—	谢谢你	Thank you so much.	非常感谢。
+you're welcome	phr.	—	不客气；不用谢	You're welcome, anytime.	不客气，随时效劳。
+excuse me	phr.	—	打扰一下；对不起；借过	Excuse me, is this seat taken?	打扰一下，这个座位有人吗？
+i'm sorry	phr.	—	对不起；我很抱歉	I'm sorry for being late.	很抱歉我迟到了。
+good morning	phr.	—	早上好	Good morning, class.	同学们早上好。
+good afternoon	phr.	—	下午好	Good afternoon, sir.	先生，下午好。
+good evening	phr.	—	晚上好	Good evening, ladies and gentlemen.	女士们先生们，晚上好。
+good night	phr.	—	晚安	Good night and sweet dreams.	晚安，做个好梦。
+see you	phr.	—	再见；回头见	See you later!	待会儿见！
+see you later	phr.	—	待会儿见；回头见	Okay, see you later.	好，回头见。
+see you tomorrow	phr.	—	明天见	See you tomorrow at nine.	明天九点见。
+take care	phr.	—	保重；小心	Take care of yourself.	照顾好自己。
+good luck	phr.	—	祝你好运	Good luck on your exam!	祝你考试顺利！
+happy birthday	phr.	—	生日快乐	Happy birthday to you!	祝你生日快乐！
+happy new year	phr.	—	新年快乐	Happy New Year to everyone!	祝大家新年快乐！
+merry christmas	phr.	—	圣诞快乐	Merry Christmas and a happy new year!	圣诞快乐，新年快乐！
+i love you	phr.	—	我爱你	I love you, Mom.	妈妈，我爱你。
+i miss you	phr.	—	我想你	I miss you so much.	我很想你。
+i don't know	phr.	—	我不知道	I don't know the answer.	我不知道答案。
+i don't understand	phr.	—	我不明白；我不理解	Sorry, I don't understand.	对不起，我不明白。
+what's your name	phr.	—	你叫什么名字	Hi, what's your name?	嗨，你叫什么名字？
+my name is	phr.	—	我的名字是	My name is Li Hua.	我叫李华。
+where are you from	phr.	—	你来自哪里	Where are you from originally?	你原本来自哪里？
+how much	phr.	—	多少钱；多少	How much is this?	这个多少钱？
+how old are you	phr.	—	你多大了	How old are you now?	你现在多大了？
+what time is it	phr.	—	现在几点了	Excuse me, what time is it?	请问现在几点了？
+no problem	phr.	—	没问题；不客气	No problem at all.	完全没问题。
+of course	phr.	—	当然；自然	Of course you can.	你当然可以。
+by the way	phr.	—	顺便说一下	By the way, I got the job.	顺便说一下，我得到了那份工作。
+as soon as possible	phr.	—	尽快	Reply as soon as possible.	请尽快回复。
+long time no see	phr.	—	好久不见	Long time no see, my friend!	好久不见，我的朋友！
+what's up	phr.	—	怎么了；最近怎样	Hey, what's up?	嘿，怎么样？
+have a nice day	phr.	—	祝你有美好的一天	Have a nice day, everyone!	祝大家有美好的一天！
+have a good trip	phr.	—	一路顺风；旅途愉快	Have a good trip to Japan.	祝你日本之行愉快。
+keep in touch	phr.	—	保持联系	Let's keep in touch.	我们保持联系吧。
+help me	phr.	—	帮帮我	Please help me with this.	请帮我处理这个。
+i need help	phr.	—	我需要帮助	Excuse me, I need help.	打扰一下，我需要帮助。
+call the police	phr.	—	叫警察	Someone call the police!	快叫警察！
+where is the bathroom	phr.	—	洗手间在哪里	Excuse me, where is the bathroom?	请问洗手间在哪里？
+can you speak english	phr.	—	你会说英语吗	Can you speak English, please?	请问你会说英语吗？
+i'm learning chinese	phr.	—	我在学中文	I'm learning Chinese this year.	我今年在学中文。
+check please	phr.	—	请结账；买单	Check, please!	请结账！
+well done	phr.	—	干得好；做得好	Well done, team!	团队干得好！
+never mind	phr.	—	没关系；别介意	Never mind, it's fine.	没关系，没事。
+good job	phr.	—	干得好	Good job on the presentation!	演讲做得很好！
+i agree	phr.	—	我同意	I agree with you.	我同意你的看法。
+artificial intelligence	n.	—	人工智能	Artificial intelligence is changing the world.	人工智能正在改变世界。
+machine learning	n.	—	机器学习	Machine learning needs data.	机器学习需要数据。
+open source	n.	—	开源	This project is open source.	这个项目是开源的。
+programming language	n.	—	编程语言	C++ is a programming language.	C++ 是一种编程语言。
+user interface	n.	—	用户界面	The user interface is beautiful.	用户界面很精美。
