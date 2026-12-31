@@ -1,101 +1,269 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-lang="zh">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LinguaFlow · 译流 — 多引擎翻译，离线词典与常用语</title>
-<meta name="description" content="LinguaFlow 译流：Google、DeepL、大模型等多引擎自动路由的翻译应用，内置离线词典与 14 语常用语手册，历史/术语库全在本机。macOS 与 Android 可下载。">
+<title data-zh="LinguaFlow 译流：多引擎翻译，离线词典与常用语" data-en="LinguaFlow: multi-engine translator with an offline dictionary">LinguaFlow 译流：多引擎翻译，离线词典与常用语</title>
+<meta name="description" data-attr="content" data-zh="LinguaFlow 译流：Google、DeepL、大模型等多引擎自动路由的翻译应用，内置离线词典与 14 语常用语手册，历史和术语库全在本机。macOS 与 Android 可下载。" data-en="LinguaFlow routes translations across Google, DeepL, LLMs and more, with a built-in offline dictionary and a 14-language phrasebook. History and glossary stay on your device. For macOS and Android." content="LinguaFlow 译流：Google、DeepL、大模型等多引擎自动路由的翻译应用，内置离线词典与 14 语常用语手册，历史和术语库全在本机。macOS 与 Android 可下载。">
+<link rel="canonical" href="https://qinhzy.github.io/linguaflow-site/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://qinhzy.github.io/linguaflow-site/">
 <meta property="og:title" content="LinguaFlow · 译流">
 <meta property="og:description" content="多引擎翻译 · 离线词典 · 常用语手册 · 术语库。macOS / Android。">
-<meta property="og:image" content="img/feature.png">
-<link rel="icon" href="img/icon.png">
-<style>
-  :root { --bg:#f3f4f9; --card:#fff; --text:#171a2c; --muted:#4b5068; --faint:#737a94; --accent:#5b5bd6; --accent2:#8b5cf6; --accent3:#ec4899; --border:rgba(20,24,60,.08); }
-  @media (prefers-color-scheme: dark) { :root { --bg:#0e1016; --card:#171a23; --text:#e8eaf2; --muted:#b3b8cc; --faint:#969db5; --accent:#818cf8; --border:rgba(255,255,255,.08); } }
-  * { box-sizing: border-box; }
-  body { margin:0; font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
-  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
-  header { padding: 56px 0 36px; }
-  .hero { display:flex; gap:32px; align-items:center; flex-wrap:wrap; }
-  .hero img.icon { width:104px; height:104px; border-radius:24px; box-shadow:0 12px 40px rgba(91,91,214,.35); }
-  h1 { font-size: 40px; margin: 0 0 6px; letter-spacing:-.5px; }
-  .tag { font-size: 18px; color: var(--muted); margin:0 0 18px; }
-  .btns { display:flex; gap:12px; flex-wrap:wrap; }
-  .btn { display:inline-block; padding:12px 20px; border-radius:12px; font-weight:700; text-decoration:none; border:1px solid var(--border); background:var(--card); color:var(--text); }
-  .btn.primary { background:linear-gradient(135deg,#6366f1,#8b5cf6 55%,#ec4899); color:#fff; border:none; }
-  .lang { float:right; font-size:14px; }
-  .lang a { color:var(--accent); margin-left:10px; text-decoration:none; }
-  section { margin: 28px 0; }
-  h2 { font-size: 24px; margin: 0 0 14px; }
-  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; }
-  .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:18px; }
-  .card h3 { margin:0 0 6px; font-size:16px; }
-  .card p { margin:0; color:var(--muted); font-size:14px; }
-  .shots { display:flex; gap:14px; overflow-x:auto; padding-bottom:8px; }
-  .shots img { height:520px; border-radius:22px; border:1px solid var(--border); flex:none; }
-  .note { font-size:13px; color:var(--faint); }
-  footer { padding: 30px 0 50px; color: var(--faint); font-size: 13px; border-top:1px solid var(--border); margin-top:30px; }
-  footer a { color: var(--accent); }
-  body .en { display:none; } body.en .zh { display:none; } body.en .en { display:initial; }
-  body.en p.en { display:block; } body.en .hero > div { flex:1 1 620px; min-width:0; }
-</style>
+<meta property="og:image" content="https://qinhzy.github.io/linguaflow-site/img/feature.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f3f4f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1016" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="img/icon-96.png" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<script src="js/boot.js"></script>
+<link rel="stylesheet" href="css/site.css">
+<script src="js/site.js" defer></script>
+<script src="js/home.js" defer></script>
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <div class="lang"><a href="#" onclick="document.body.classList.remove('en');return false;">中文</a><a href="#" onclick="document.body.classList.add('en');return false;">English</a></div>
-    <div class="hero">
-      <img class="icon" src="img/icon.png" alt="LinguaFlow icon">
-      <div>
-        <h1>LinguaFlow · 译流</h1>
-        <p class="tag"><span class="zh">多引擎翻译 · 离线词典 · 14 语常用语手册 · 术语库 —— 数据全在你自己的设备上</span><span class="en">Multi-engine translation · offline dictionary · 14-language phrasebook · glossary — your data stays on your device</span></p>
-        <div class="btns">
-          <a class="btn primary" id="dl-android" href="https://github.com/qinhzy/linguaflow-site/releases/latest/download/LinguaFlow-1.5.1-android.apk"><span class="zh">下载 Android 版（APK）</span><span class="en">Download for Android (APK)</span></a>
-          <a class="btn" id="dl-mac" href="https://github.com/qinhzy/linguaflow-site/releases/latest/download/LinguaFlow-1.5.1-macos.zip"><span class="zh">下载 macOS 版</span><span class="en">Download for macOS</span></a>
-          <a class="btn" id="buy" href="https://github.com/qinhzy/linguaflow-site/releases/latest"><span class="zh">全部版本</span><span class="en">All releases</span></a>
-        </div>
-        <p class="note zh">macOS 版未经 Apple 公证：首次打开请右键 App →「打开」。Android 需允许安装未知来源应用。iOS 版即将上架。</p>
-        <p class="note en">The macOS build is not notarized yet: right-click the app → Open the first time. Android needs "install from unknown sources". iOS is coming to the App Store.</p>
+<svg class="sprite" aria-hidden="true">
+  <defs>
+    <g id="i-copy" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></g>
+    <g id="i-speaker" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5v5h3l4 3.5V6L7 9.5H4z"/><path d="M15 9a4 4 0 0 1 0 6M17.5 6.5a7.5 7.5 0 0 1 0 11"/></g>
+    <g id="i-search" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></g>
+    <path id="i-up" d="M6 15l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="i-down" d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="i-close" d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <path id="i-download" d="M12 4v11M7.5 10.5L12 15l4.5-4.5M4 17v2a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </defs>
+</svg>
+<a class="skip" href="#main"><span class="zh">跳到正文</span><span class="en">Skip to content</span></a>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="img/icon-96.png" alt="" width="34" height="34">LinguaFlow<span class="zh">译流</span></a>
+    <nav class="nav" id="nav" data-attr="aria-label" data-zh="主导航" data-en="Main">
+      <a href="#try"><span class="zh">试用</span><span class="en">Try it</span></a>
+      <a href="#engines"><span class="zh">引擎</span><span class="en">Engines</span></a>
+      <a href="#screens"><span class="zh">界面</span><span class="en">Screens</span></a>
+      <a href="#privacy"><span class="zh">隐私</span><span class="en">Privacy</span></a>
+      <a href="#download"><span class="zh">下载</span><span class="en">Download</span></a>
+    </nav>
+    <div class="seg js-only" role="group" data-attr="aria-label" data-zh="语言 / Language" data-en="Language / 语言">
+      <button type="button" data-set-lang="zh" lang="zh-CN" aria-label="中文">中</button>
+      <button type="button" data-set-lang="en" lang="en" aria-label="EN, English">EN</button>
+    </div>
+    <button type="button" class="icon-btn js-only" id="theme" data-attr="aria-label" data-zh="切换深色或浅色" data-en="Toggle dark mode">
+      <svg class="icon i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+      <svg class="icon i-sun" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4"/></g></svg>
+    </button>
+    <button type="button" class="icon-btn" id="menu" aria-expanded="false" aria-controls="nav" data-attr="aria-label" data-zh="菜单" data-en="Menu">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <h1><span class="zh"><span class="nb">多个翻译引擎，</span><span class="nb">装进一个本地应用</span></span><span class="en"><span class="nb">Many engines,</span> <span class="nb">one local translator</span></span></h1>
+      <p class="lead"><span class="zh">译流按你排好的顺序调用 Google、DeepL、大模型等引擎，一个失败就换下一个。断网时还有离线词典和 14 语常用语。没有账户，历史、术语库和密钥只存在你的设备上。</span><span class="en">LinguaFlow calls Google, DeepL, LLMs and other engines in the order you set, and moves on when one fails. Offline, you still have a dictionary and a 14-language phrasebook. No account: history, glossary and keys stay on your device.</span></p>
+      <div class="cta" id="cta">
+        <a class="btn primary" id="cta-try" href="#try" hidden><span class="zh">先在网页上试用</span><span class="en">Try it in the browser</span></a>
+        <a class="btn" data-dl="android" href="https://github.com/qinhzy/linguaflow-site/releases/download/v1.5.1/LinguaFlow-1.5.1-android.apk"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-download"/></svg><span class="zh">下载 Android 版</span><span class="en">Download for Android</span></a>
+        <a class="btn" data-dl="macos" href="https://github.com/qinhzy/linguaflow-site/releases/download/v1.5.1/LinguaFlow-1.5.1-macos.zip"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-download"/></svg><span class="zh">下载 macOS 版</span><span class="en">Download for macOS</span></a>
+      </div>
+      <p class="fine cta-note" id="cta-note"><span class="zh">Android 7.0 及以上，或 Apple 芯片的 Mac。</span><span class="en">Android 7.0 or later, or a Mac with Apple silicon.</span></p>
+    </div>
+    <div class="stage">
+      <img class="desk" src="img/shots/3_phrasebook-1180.webp" srcset="img/shots/3_phrasebook-1180.webp 1180w, img/shots/3_phrasebook.webp 2360w" sizes="(max-width: 860px) 90vw, 540px" width="1180" height="760" fetchpriority="high" data-attr="alt" data-zh="译流桌面版的常用语手册页面" data-en="The phrasebook in LinguaFlow for desktop, shown in Chinese" alt="">
+      <img class="phone" src="img/shots/1_translate.webp" width="414" height="900" data-attr="alt" data-zh="译流手机版把一句英文译成中文" data-en="LinguaFlow on a phone translating an English sentence into Chinese" alt="">
+    </div>
+  </div>
+</div>
+
+<section id="try" class="js-only">
+  <div class="wrap">
+    <h2><span class="zh">不用安装，先试试离线内容</span><span class="en">Try the offline content right here</span></h2>
+    <p class="lead"><span class="zh">这里的常用语和词典与 App 内置的数据相同，查询都在你的浏览器里完成。</span><span class="en">This is the same phrasebook and dictionary the app ships with. Lookups run entirely in your browser.</span></p>
+    <div class="tabs" role="tablist" data-attr="aria-label" data-zh="离线内容" data-en="Offline content">
+      <button type="button" role="tab" id="tab-phrases" aria-controls="panel-phrases" aria-selected="true"><span class="zh">常用语手册</span><span class="en">Phrasebook</span></button>
+      <button type="button" role="tab" id="tab-dict" aria-controls="panel-dict" aria-selected="false" tabindex="-1"><span class="zh">离线词典</span><span class="en">Dictionary</span></button>
+    </div>
+
+    <div class="try" role="tabpanel" id="panel-phrases" aria-labelledby="tab-phrases">
+      <div class="pick"><div class="pick-in">
+        <label class="search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-search"/></svg><input type="search" id="phrase-q" autocomplete="off" data-attr="placeholder" data-zh="搜索常用语，任何语言都行" data-en="Search in any language" aria-labelledby="tab-phrases"></label>
+        <div class="chips scroll" id="phrase-cats" role="group" data-attr="aria-label" data-zh="分类" data-en="Category"></div>
+        <ul class="phrases" id="phrase-list" role="listbox" tabindex="0" aria-labelledby="tab-phrases"></ul>
+      </div></div>
+      <div class="out">
+        <p class="out-src" id="phrase-src" aria-live="polite"></p>
+        <ul class="langs" id="phrase-langs"></ul>
       </div>
     </div>
-  </header>
 
-  <section>
-    <img src="img/feature.png" alt="LinguaFlow" style="width:100%;border-radius:20px;border:1px solid var(--border)">
-  </section>
-
-  <section>
-    <h2><span class="zh">为什么用译流</span><span class="en">Why LinguaFlow</span></h2>
-    <div class="grid">
-      <div class="card"><h3><span class="zh">多引擎自动路由</span><span class="en">Engine routing</span></h3><p><span class="zh">Google、MyMemory、LibreTranslate、DeepL、OpenAI 兼容大模型（含本地 Ollama）、百度翻译——按你的顺序尝试，失败自动切换，也能并排对比一键采用。</span><span class="en">Google, MyMemory, LibreTranslate, DeepL, any OpenAI-compatible LLM (local Ollama too) and Baidu — tried in your order with automatic fallback, or compared side by side.</span></p></div>
-      <div class="card"><h3><span class="zh">离线也能用</span><span class="en">Works offline</span></h3><p><span class="zh">内置英汉词典（音标、词性、例句、中文反查）与 64 句 × 14 种语言的常用语手册，不联网也能查、能朗读。</span><span class="en">Built-in English–Chinese dictionary (phonetics, parts of speech, examples, reverse lookup) and a phrasebook of 64 phrases in 14 languages, with read-aloud.</span></p></div>
-      <div class="card"><h3><span class="zh">你的数据归你</span><span class="en">Your data is yours</span></h3><p><span class="zh">没有账户、没有统计 SDK。历史、收藏、术语库、密钥都保存在本机，备份文件桌面版与手机版通用。</span><span class="en">No accounts, no analytics. History, favourites, glossary and API keys stay on the device; backups work across desktop and mobile.</span></p></div>
-      <div class="card"><h3><span class="zh">为长文本和术语而做</span><span class="en">Built for real work</span></h3><p><span class="zh">旧译文原位保留、可取消、整理 PDF 硬换行、术语库固定专有名词译法并交给大模型遵循，四语界面与深色模式。</span><span class="en">Previous result stays while you edit, cancellable requests, PDF line-break tidying, a glossary that LLM engines must follow, four interface languages, dark mode.</span></p></div>
+    <div class="dict" role="tabpanel" id="panel-dict" aria-labelledby="tab-dict" hidden>
+      <label class="search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-search"/></svg><input type="search" id="dict-q" autocomplete="off" autocapitalize="off" spellcheck="false" data-attr="placeholder" data-zh="输入英文单词，或用中文反查" data-en="Type an English word, or a Chinese one to look it up in reverse" aria-labelledby="tab-dict"></label>
+      <div class="chips" id="dict-tips"></div>
+      <div id="dict-out" aria-live="polite"></div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section>
-    <h2><span class="zh">截图</span><span class="en">Screenshots</span></h2>
-    <div class="shots">
-      <img src="img/shots/1_translate.png" alt="翻译"><img src="img/shots/2_dictionary.png" alt="词典"><img src="img/shots/3_phrasebook.png" alt="常用语"><img src="img/shots/4_history.png" alt="记录"><img src="img/shots/5_settings.png" alt="设置">
+<section id="engines">
+  <div class="wrap">
+    <h2><span class="zh">一个引擎失败，下一个接上</span><span class="en">When one engine fails, the next takes over</span></h2>
+    <p class="lead"><span class="zh">译流从上往下依次尝试，连续失败的引擎会暂时冷却。<span class="js-only">关掉几个引擎或调整顺序，看看译文最后由谁给出。</span></span><span class="en">LinguaFlow tries engines from top to bottom, and rests any that keep failing. <span class="js-only">Switch a few off or reorder them to see which one ends up answering.</span></span></p>
+    <div class="route">
+      <div class="engines js-only">
+        <ol id="engine-list"></ol>
+        <p class="offline-row" id="engine-offline"></p>
+      </div>
+      <div class="bubbles js-only">
+        <p class="bubble src"><span class="zh">Nice to meet you</span><span class="en">很高兴认识你</span><small><span class="zh">原文，英语</span><span class="en">Source, Chinese</span></small></p>
+        <p class="bubble dst" aria-live="polite"><span class="zh">很高兴认识你</span><span class="en">Nice to meet you</span><small id="engine-by"></small></p>
+        <p class="fine route-note"><span class="zh">这是演示，不会真的发出翻译请求。</span><span class="en">This is a simulation. No translation request is sent.</span></p>
+      </div>
+      <noscript><p>Google, MyMemory, LibreTranslate, DeepL, OpenAI-compatible LLMs, Baidu / 百度翻译</p></noscript>
     </div>
-  </section>
-
-  <section>
-    <h2><span class="zh">平台</span><span class="en">Platforms</span></h2>
-    <div class="grid">
-      <div class="card"><h3>macOS</h3><p><span class="zh">原生窗口，全局快捷键 ⌃⌥T / ⌃⌥S 翻译选中文字，菜单栏「服务」集成，命令行工具。</span><span class="en">Native window, global shortcuts ⌃⌥T / ⌃⌥S to translate the selection, Services menu, command-line tool.</span></p></div>
-      <div class="card"><h3>Android</h3><p><span class="zh">文字选择菜单中的「翻译」、分享到译流、系统朗读。</span><span class="en">"Translate" in the text-selection toolbar, share to LinguaFlow, system read-aloud.</span></p></div>
-      <div class="card"><h3>iOS</h3><p><span class="zh">分享扩展一键送入翻译，App Store 版即将上线。</span><span class="en">Share Extension hands text to the translator; App Store release coming.</span></p></div>
-      <div class="card"><h3>Linux</h3><p><span class="zh">在浏览器中运行的桌面版，`make` 即可构建。</span><span class="en">Desktop build that runs in the browser; build with `make`.</span></p></div>
+    <div class="facts">
+      <div><h3><span class="zh">并排对比</span><span class="en">Compare side by side</span></h3><p><span class="zh">同一段文字交给几个引擎，挑满意的一条直接采用。</span><span class="en">Send the same text to several engines and keep the version you like.</span></p></div>
+      <div><h3><span class="zh">接入大模型</span><span class="en">Bring your own LLM</span></h3><p><span class="zh">任何 OpenAI 兼容接口都能用，包括跑在自己电脑上的 Ollama。</span><span class="en">Any OpenAI-compatible endpoint works, including Ollama on your own machine.</span></p></div>
+      <div><h3><span class="zh">术语库</span><span class="en">Glossary</span></h3><p><span class="zh">固定专有名词的译法。整句命中直接使用，片段命中则交给大模型遵循。</span><span class="en">Pin how terms are translated. Exact matches are used as is, and partial matches are passed to LLMs to follow.</span></p></div>
+      <div><h3><span class="zh">长文本</span><span class="en">Long text</span></h3><p><span class="zh">近 2 万字的文章可一次译完，中途能取消，还能整理 PDF 里的硬换行。</span><span class="en">Translate about 20,000 characters in one go, cancel midway, and tidy hard line breaks from PDFs.</span></p></div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <footer>
-    <span class="zh">© 2026 LinguaFlow · <a href="privacy.html">隐私政策</a> · <a href="portfolio.html">关于开发者</a></span>
-    <span class="en">© 2026 LinguaFlow · <a href="privacy.html">Privacy policy</a> · <a href="portfolio.html">About the developer</a></span>
-  </footer>
-</div>
-<script>if (!/^zh/i.test(navigator.language)) document.body.classList.add('en');</script>
+<section id="screens">
+  <div class="wrap">
+    <h2><span class="zh">看看界面</span><span class="en">A look inside</span></h2>
+    <p class="lead en">Screenshots show the Chinese interface. The app also comes in English, Traditional Chinese and Japanese.</p>
+    <div class="screens">
+      <div class="screen-tabs" role="tablist" data-attr="aria-label" data-zh="界面截图" data-en="Screenshots">
+        <button type="button" role="tab" id="s1" aria-controls="p1" aria-selected="true"><b><span class="zh">翻译</span><span class="en">Translate</span></b><span class="d"><span class="zh">自动检测语言，给出拼音和其他译法，可以朗读、复制和收藏。</span><span class="en">Detects the language, adds pinyin and alternatives, and reads the result aloud.</span></span></button>
+        <button type="button" role="tab" id="s2" aria-controls="p2" aria-selected="false" tabindex="-1"><b><span class="zh">词典</span><span class="en">Dictionary</span></b><span class="d"><span class="zh">离线词条有音标、词性和例句，联网时再补上在线释义。</span><span class="en">Offline entries have phonetics and examples. Online senses are added when you are connected.</span></span></button>
+        <button type="button" role="tab" id="s3" aria-controls="p3" aria-selected="false" tabindex="-1"><b><span class="zh">常用语</span><span class="en">Phrasebook</span></b><span class="d"><span class="zh">64 句按场景分类，可以朗读、复制，或送去翻译。</span><span class="en">64 phrases sorted by situation, ready to play, copy or send to the translator.</span></span></button>
+        <button type="button" role="tab" id="s4" aria-controls="p4" aria-selected="false" tabindex="-1"><b><span class="zh">历史</span><span class="en">History</span></b><span class="d"><span class="zh">记录只存在本机，可以搜索、收藏、导出 CSV。</span><span class="en">Kept on your device. Search it, star entries or export to CSV.</span></span></button>
+        <button type="button" role="tab" id="s5" aria-controls="p5" aria-selected="false" tabindex="-1"><b><span class="zh">设置</span><span class="en">Settings</span></b><span class="d"><span class="zh">调整引擎顺序，填写密钥，切换界面语言和深浅主题。</span><span class="en">Reorder engines, add keys, and switch interface language or theme.</span></span></button>
+      </div>
+      <div>
+        <div class="shot tall" role="tabpanel" id="p1" aria-labelledby="s1"><button type="button" data-zoom="img/shots/1_translate.webp"><img src="img/shots/1_translate.webp" width="414" height="900" loading="lazy" data-attr="alt" data-zh="翻译界面，点击放大" data-en="Translate screen, click to enlarge" alt=""></button></div>
+        <div class="shot tall" role="tabpanel" id="p2" aria-labelledby="s2" hidden><button type="button" data-zoom="img/shots/2_dictionary.webp"><img src="img/shots/2_dictionary.webp" width="414" height="900" loading="lazy" data-attr="alt" data-zh="词典界面，点击放大" data-en="Dictionary screen, click to enlarge" alt=""></button></div>
+        <div class="shot" role="tabpanel" id="p3" aria-labelledby="s3" hidden><button type="button" data-zoom="img/shots/3_phrasebook.webp"><img src="img/shots/3_phrasebook-1180.webp" srcset="img/shots/3_phrasebook-1180.webp 1180w, img/shots/3_phrasebook.webp 2360w" sizes="(max-width: 860px) 92vw, 812px" width="1180" height="760" loading="lazy" data-attr="alt" data-zh="常用语界面，点击放大" data-en="Phrasebook screen, click to enlarge" alt=""></button></div>
+        <div class="shot" role="tabpanel" id="p4" aria-labelledby="s4" hidden><button type="button" data-zoom="img/shots/4_history.webp"><img src="img/shots/4_history-1180.webp" srcset="img/shots/4_history-1180.webp 1180w, img/shots/4_history.webp 2360w" sizes="(max-width: 860px) 92vw, 812px" width="1180" height="760" loading="lazy" data-attr="alt" data-zh="历史界面，点击放大" data-en="History screen, click to enlarge" alt=""></button></div>
+        <div class="shot" role="tabpanel" id="p5" aria-labelledby="s5" hidden><button type="button" data-zoom="img/shots/5_settings.webp"><img src="img/shots/5_settings-1180.webp" srcset="img/shots/5_settings-1180.webp 1180w, img/shots/5_settings.webp 2360w" sizes="(max-width: 860px) 92vw, 812px" width="1180" height="760" loading="lazy" data-attr="alt" data-zh="设置界面，点击放大" data-en="Settings screen, click to enlarge" alt=""></button></div>
+        <p class="shot-text" id="shot-text" aria-hidden="true"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="privacy" class="band">
+  <div class="wrap">
+    <h2><span class="zh">文字只去你选的引擎</span><span class="en">Your text goes only to the engines you choose</span></h2>
+    <p class="lead"><span class="zh">文字由 App 直接发给引擎，不经过开发者，开发者也收不到你的任何数据。</span><span class="en">The app talks to the engines directly. Nothing passes through the developer, who never receives your data.</span></p>
+    <dl class="flows">
+      <div><dt><span class="zh">留在设备上</span><span class="en">Stays on your device</span></dt><dd><span class="zh">翻译历史、收藏、术语库、草稿、设置和 API 密钥。备份文件在桌面版和手机版之间通用，默认不含密钥。</span><span class="en">History, favourites, glossary, drafts, settings and API keys. Backups move between desktop and mobile, and leave keys out by default.</span></dd></div>
+      <div><dt><span class="zh">会发送出去</span><span class="en">Leaves your device</span></dt><dd><span class="zh">你要在线翻译或查询的文字，直接发给你启用的引擎。关掉所有在线引擎，就只用离线内容。</span><span class="en">Text you translate or look up online, sent straight to the engines you enabled. Turn them all off to stay offline.</span></dd></div>
+      <div><dt><span class="zh">根本没有</span><span class="en">Not there at all</span></dt><dd><span class="zh">账户、统计 SDK 和广告。Android 版只申请联网这一项权限。</span><span class="en">Accounts, analytics SDKs and ads. The Android app asks for one permission: internet access.</span></dd></div>
+    </dl>
+    <p class="more"><a href="privacy.html"><span class="zh">阅读完整隐私政策</span><span class="en">Read the full privacy policy</span></a></p>
+  </div>
+</section>
+
+<section id="download">
+  <div class="wrap">
+    <h2><span class="zh">下载译流 <span data-rel="version">1.5.1</span></span><span class="en">Download LinguaFlow <span data-rel="version">1.5.1</span></span></h2>
+    <p class="lead"><span class="zh"><span data-rel="date">2026-09-21</span> 发布。安装包托管在 GitHub。</span><span class="en">Released <span data-rel="date">2026-09-21</span>. Files are hosted on GitHub.</span></p>
+    <div class="builds">
+      <article class="build" id="build-android">
+        <div class="build-head">
+          <div>
+            <h3>Android<span class="tag yours-tag"><span class="zh">适合你的设备</span><span class="en">For this device</span></span></h3>
+            <p><span class="zh">Android 7.0 及以上。在其他应用里选中文字，菜单里就有「翻译」，也可以分享到译流。</span><span class="en">Android 7.0 or later. Select text in any app and pick Translate from the menu, or share it to LinguaFlow.</span></p>
+          </div>
+          <div class="qr"><img src="img/qr-download.svg" width="104" height="104" loading="lazy" data-attr="alt" data-zh="本页下载区的二维码" data-en="QR code for this download section" alt=""><span class="zh">手机扫码下载</span><span class="en">Scan to get it on your phone</span></div>
+        </div>
+        <a class="btn primary" data-dl="android" href="https://github.com/qinhzy/linguaflow-site/releases/download/v1.5.1/LinguaFlow-1.5.1-android.apk"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-download"/></svg><span class="zh">下载 APK</span><span class="en">Download APK</span><span data-rel="android-size">60.6 MB</span></a>
+        <div id="steps-android">
+          <ol class="steps">
+            <li><span class="zh">下载完成后点开 APK 文件。</span><span class="en">Open the APK once it has downloaded.</span></li>
+            <li><span class="zh">系统提示时，允许浏览器「安装未知应用」。</span><span class="en">When asked, allow your browser to install unknown apps.</span></li>
+            <li><span class="zh">返回上一步，点「安装」。</span><span class="en">Go back and tap Install.</span></li>
+          </ol>
+        </div>
+        <div class="sha"><span>SHA-256</span><code data-rel="android-sha">7b060852335ea06a805971730f2f93c8e0984588b92705925c7f030a378ed1f5</code><button type="button" class="icon-btn js-only" data-copy-sha="android" data-attr="aria-label" data-zh="复制 Android 版校验值" data-en="Copy Android checksum"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-copy"/></svg></button></div>
+      </article>
+
+      <article class="build" id="build-macos">
+        <div class="build-head">
+          <div>
+            <h3>macOS<span class="tag yours-tag"><span class="zh">适合你的设备</span><span class="en">For this device</span></span></h3>
+            <p><span class="zh">需要 Apple 芯片（M 系列），暂不支持 Intel Mac。按 <kbd>⌃⌥T</kbd> 唤起译流，按 <kbd>⌃⌥S</kbd> 翻译选中的文字，右键「服务」菜单里也有。附带命令行工具。</span><span class="en">Needs Apple silicon (M series). Intel Macs are not supported yet. Press <kbd>⌃⌥T</kbd> to open LinguaFlow and <kbd>⌃⌥S</kbd> to translate the selection, or use the Services menu. Includes a command-line tool.</span></p>
+          </div>
+        </div>
+        <a class="btn primary" data-dl="macos" href="https://github.com/qinhzy/linguaflow-site/releases/download/v1.5.1/LinguaFlow-1.5.1-macos.zip"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-download"/></svg><span class="zh">下载 ZIP</span><span class="en">Download ZIP</span><span data-rel="macos-size">1.4 MB</span></a>
+        <div id="steps-macos">
+          <ol class="steps">
+            <li><span class="zh">解压，把 LinguaFlow 拖进「应用程序」。</span><span class="en">Unzip and drag LinguaFlow into Applications.</span></li>
+            <li><span class="zh">打开一次。系统会提示无法验证，先关掉提示。</span><span class="en">Open it once. macOS says it can't verify the app, so dismiss the message.</span></li>
+            <li><span class="zh">到「系统设置」的「隐私与安全性」，在页面下方点「仍要打开」。</span><span class="en">In System Settings, open Privacy &amp; Security, scroll down and click Open Anyway.</span></li>
+          </ol>
+          <p class="fine"><span class="zh">这一版还没有经过 Apple 公证，所以首次打开多两步。macOS 14 及更早版本可以右键 App，选「打开」。</span><span class="en">The extra steps are there because this build is not notarized by Apple yet. On macOS 14 and earlier you can right-click the app and choose Open.</span></p>
+        </div>
+        <div class="sha"><span>SHA-256</span><code data-rel="macos-sha">55d890f0ed6430d7dca161e050206567e8a71975b0958feacaf03249e7258cd8</code><button type="button" class="icon-btn js-only" data-copy-sha="macos" data-attr="aria-label" data-zh="复制 macOS 版校验值" data-en="Copy macOS checksum"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-copy"/></svg></button></div>
+      </article>
+    </div>
+    <div class="others">
+      <p><b>iOS</b><span class="zh">即将上架 App Store，可以从分享菜单直接送去翻译。</span><span class="en">Coming to the App Store, with a share extension that sends text to the translator.</span></p>
+      <p><b>Linux</b><span class="zh">在浏览器中运行的桌面版，用 <code>make</code> 自行构建，暂无预编译包。</span><span class="en">A desktop build that runs in the browser. Build it with <code>make</code>, as there is no prebuilt package yet.</span></p>
+    </div>
+  </div>
+</section>
+
+<section id="changes">
+  <div class="wrap">
+    <h2><span class="zh">更新记录</span><span class="en">What's new</span></h2>
+    <p class="newer" id="newer" hidden><b data-rel="version"></b> <span class="zh">已发布，</span><span class="en">is out. </span><a href="https://github.com/qinhzy/linguaflow-site/releases/latest"><span class="zh">查看更新说明</span><span class="en">Read the release notes</span></a></p>
+    <ol class="log">
+      <li class="v"><h3>1.5.1<time datetime="2026-09-21">2026-09-21</time></h3>
+        <ul>
+          <li><span class="zh">长篇中文和日文用 Google 引擎翻译不再失败，近 2 万字的中文文章可以一次译完。</span><span class="en">Long Chinese and Japanese texts no longer fail on the Google engine. A 20,000-character article translates in one go.</span></li>
+          <li><span class="zh">译法里包含原词的术语（如「GPU → GPU（图形处理器）」）不再被重复展开。</span><span class="en">Glossary entries whose translation contains the source term are no longer expanded twice.</span></li>
+          <li><span class="zh">引擎超时和无法连接分开提示，长文本超时不再让引擎进入 90 秒冷却。</span><span class="en">Timeouts are reported separately from being offline, and a long text that times out no longer triggers the 90-second cooldown.</span></li>
+          <li><span class="zh">有长度上限的引擎改为在句末切分，繁體界面补上了中文引擎说明。</span><span class="en">Engines with a length limit now split at sentence ends, and the Traditional Chinese interface shows Chinese engine descriptions.</span></li>
+        </ul></li>
+      <li class="v"><h3>1.5.0<time datetime="2026-09-21">2026-09-21</time></h3>
+        <ul><li><span class="zh">首个公开版本，包含 macOS 桌面版和 Android 版，共用同一个 C++ 翻译核心。</span><span class="en">First public release for macOS and Android, sharing one C++ translation core.</span></li></ul></li>
+    </ol>
+    <p><a href="https://github.com/qinhzy/linguaflow-site/releases"><span class="zh">在 GitHub 查看全部版本</span><span class="en">See all releases on GitHub</span></a></p>
+  </div>
+</section>
+</main>
+
+<footer class="site-foot"><div class="wrap">
+  <span>© 2026 LinguaFlow</span>
+  <a href="privacy.html"><span class="zh">隐私政策</span><span class="en">Privacy policy</span></a>
+  <a href="portfolio.html"><span class="zh">关于开发者</span><span class="en">About the developer</span></a>
+</div></footer>
+
+<dialog class="sheet" id="install" aria-labelledby="install-title"><div class="sheet-in">
+  <h2 id="install-title"></h2>
+  <div id="install-body"></div>
+  <div class="sheet-foot"><a id="install-retry" href="#"><span class="zh">没有开始下载？点这里</span><span class="en">Download didn't start?</span></a><button type="button" class="btn primary" data-close><span class="zh">知道了</span><span class="en">Got it</span></button></div>
+</div></dialog>
+
+<dialog class="sheet" id="wechat" aria-labelledby="wechat-title"><div class="sheet-in">
+  <h2 id="wechat-title"><span class="zh">请在浏览器中打开</span><span class="en">Open this page in a browser</span></h2>
+  <p><span class="zh">微信里不能直接下载安装包。点右上角的「···」，选「在浏览器打开」，再点下载。</span><span class="en">WeChat blocks app downloads. Tap ··· at the top right, choose Open in Browser, then download again.</span></p>
+  <div class="sheet-foot"><button type="button" class="link-btn" id="wechat-copy"><span class="zh">复制网址</span><span class="en">Copy link</span></button><button type="button" class="btn primary" data-close><span class="zh">知道了</span><span class="en">Got it</span></button></div>
+</div></dialog>
+
+<dialog class="zoom" id="zoom" data-attr="aria-label" data-zh="截图大图" data-en="Enlarged screenshot">
+  <div class="zoom-scroll"><img id="zoom-img" alt=""></div>
+  <button type="button" class="icon-btn" data-close data-attr="aria-label" data-zh="关闭" data-en="Close"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-close"/></svg></button>
+</dialog>
+<div class="toast" id="toast" role="status"></div>
 </body>
 </html>
